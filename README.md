@@ -1,2 +1,2 @@
 # sandbox-lib
-Sandbox library for join.pycal.org tests
+Sandbox library for join.pycal.org tests.
